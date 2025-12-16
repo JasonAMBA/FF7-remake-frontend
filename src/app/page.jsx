@@ -1,6 +1,7 @@
 'use client';
 import Image from "next/image";
 import styles from "./page.module.scss";
+import Link from "next/link";
 
 export default function Home() {
 
@@ -26,7 +27,7 @@ export default function Home() {
         <p>DECOUVREZ L’HISTOIRE DE FINAL FANTASY VII REMAKE </p>
         <div className={styles.flex}>
           <button className={styles.homeBtn} onClick={scrollIntoStorySection}>Voir le contenu</button>
-          <button className={styles.homeBtn}>Commencer l'aventure</button>
+          <Link href='/register'><button className={styles.homeBtn}>Commencer l'aventure</button></Link>
         </div>
       </section>
 
@@ -104,7 +105,7 @@ export default function Home() {
           height={49}
         />
         <p className={styles.footerSectionBlokTitle}>Un projet pense par des fans et pour des fans !</p>
-        <p className={styles.footerSectionBlokText}>Ce site web est né de notre passion pour Final Fantasy VII. Chaque section du site a été réalisé avec soin pour rendre hommage à l’univers du jeu.</p>
+        <p className={styles.footerSectionBlokText}>Ce site web est né de notre passion pour Final Fantasy VII. Chaque section du site a été réalisée avec soin pour rendre hommage à l’univers du jeu.</p>
       </section>
     </>
   );

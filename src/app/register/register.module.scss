@@ -1,0 +1,187 @@
+@import "../../styles/variables";
+
+.background {
+  background-image: url("https://final-fantasy-vii-project.s3.eu-north-1.amazonaws.com/home-page/Background+footer.png");
+  background-color: black;
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.center {
+  text-align: center;
+  padding: 20px;
+}
+
+.flex {
+  display: flex;
+  gap: 20px;
+}
+
+.spaceAround {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.formBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+
+  .titleForm {
+    font-family: var(--font-optima);
+    font-size: 40px;
+    color: $cyan-light;
+  }
+
+  label {
+    font-family: var(--font-optima);
+    font-size: 32px;
+    color: $cyan-ultra-light;
+  }
+
+  input {
+    border: none;
+    background-color: transparent;
+    outline: none;
+    font-size: 24px;
+    color: $cyan-ultra-light;
+    opacity: 0.7;
+    text-align: center;
+  }
+
+  input::placeholder {
+    color: $cyan-ultra-light; 
+  }
+
+  button {
+    position: relative;
+    letter-spacing: 3px;
+    width: 350px;
+    height: 39px;
+
+    font-family: var(--font-noto-sans-jp);
+    font-size: 24px;
+    color: white;
+
+    border: none;
+    background-color: transparent;
+
+    background-image: url("https://final-fantasy-vii-project.s3.eu-north-1.amazonaws.com/background-btn/background-btn.png");
+    background-size: 100% 100%;
+
+    cursor: pointer;
+    transition:
+      background-image 0.25s ease-in-out,
+  }
+
+  button:hover {
+    background-image: url("https://final-fantasy-vii-project.s3.eu-north-1.amazonaws.com/background-btn/background-btn-hover.png");
+    background-size: 100% 100%;
+  }
+
+  .quote {
+    font-family: var(--font-optima);
+    font-style: italic;
+    font-size: 24px;
+    text-align: center;
+
+    letter-spacing: 3px;
+    color: $cyan-ultra-light;
+  }
+
+  p {
+    font-family: var(--font-optima);
+    font-size: 24px;
+    color: $cyan-ultra-light;
+    font-style: normal;
+  }
+
+  .characterRow {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .character {
+    cursor: pointer;
+    padding: 5px;
+    border: 2px solid transparent;
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .character:hover {
+    transform: scale(1.1);
+  }
+
+  .selected {
+    border-color: $cyan-light;
+    border-radius: 8px;
+  }
+
+  .column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .spaceAround {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .spaceAround > div:last-child {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .formBlock {
+
+    .titleForm {
+      font-size: 28px;
+    }
+
+    label {
+      font-size: 22px;
+    }
+
+    input {
+      font-size: 18px;
+    }
+
+    button {
+      width: 280px;
+      font-size: 18px;
+    }
+
+    .quote {
+      font-size: 18px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .characterRow {
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+  }
+
+  .center img {
+    width: 200px !important;
+    height: auto !important;
+  }
+
+  .flex {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
